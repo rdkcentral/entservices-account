@@ -195,3 +195,4 @@ TEST_F(Account_L2Test, SetLastCheckoutResetTime_OverwriteValue)
     EXPECT_EQ(Core::ERROR_NONE, m_AccountPlugin->GetLastCheckoutResetTime(result));
     EXPECT_EQ(secondResetTime, result.resetTime);
 }
+
